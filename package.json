@@ -2,7 +2,7 @@
   "name": "morph-template-syntax-highlighting",
   "displayName": "Morph Template Syntax Highlighting",
   "description": "Syntax highlighting for .morph template files with light/dark theme variants, placeholder detection and section highlighting",
-  "version": "0.0.7",
+  "version": "0.1.0",
   "publisher": "peternaydenov",
   "engines": {
     "vscode": "^1.134.0"
