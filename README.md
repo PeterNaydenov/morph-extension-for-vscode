@@ -94,12 +94,14 @@ The extension provides two theme variants:
 
 ### Placeholder Syntax
 
-Placeholders use three-section format: `{data:action:name}`
+Placeholders use three-section format: `{{data:action:name}}`
 
-- `{::name}` - Named placeholder
-- `{data::}` - Data-only placeholder
-- `{::action}` - Action-only placeholder
-- `{data:action:name}` - Complete placeholder
+- `{{data::}}` or `{{data}}` - Data-only placeholder
+- `{{:action:}}` or `{{:action}}` - Action-only placeholder
+- `{{::name}}` - Named placeholder
+- `{{data:action:name}}` - Complete placeholder
+
+Placeholders are also highlighted inside HTML attributes: `<a href="{{url}}">`
 
 ### Section Structure
 

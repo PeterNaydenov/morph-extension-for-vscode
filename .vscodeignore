@@ -2,6 +2,16 @@
 .vscode-test/**
 src/**/*.ts
 src/test/**
+out/test/**
+test-fixtures/**
+scripts/**
+test.morph
+test-theme.morph
+THEME_VARIANTS_SUMMARY.md
+AGENTS.md
+jsconfig.json
+icon.svg
+.npmignore
 .gitignore
 .yarnrc
 vsc-extension-quickstart.md
@@ -23,4 +33,5 @@ tests/**
 **/README.md
 !src/language-configuration.json
 !src/syntaxes/morph.tmLanguage.json
-!src/themes/morph-theme.json
+!src/themes/morph-light.json
+!src/themes/morph-dark.json

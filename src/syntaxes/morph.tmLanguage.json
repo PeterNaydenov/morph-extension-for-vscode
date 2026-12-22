@@ -16,6 +16,15 @@
       "include": "#template-section"
     }
   ],
+  "injections": {
+    "L:source.morph - meta.placeholder.morph - source.js.embedded.morph - source.css.embedded.morph - source.json.embedded.morph - comment": {
+      "patterns": [
+        {
+          "include": "#placeholder"
+        }
+      ]
+    }
+  },
   "repository": {
     "script-handshake-section": {
       "name": "source.json.embedded.morph",
@@ -60,52 +69,30 @@
     },
     "placeholder": {
       "name": "meta.placeholder.morph",
-      "begin": "\\{\\{",
-      "end": "\\}\\}",
-      "patterns": [
-        {
-          "include": "#placeholder-content"
+      "match": "(\\{\\{)([^:}]*)(?:(:)([^:}]*))?(?:(:)([^}]*))?(\\}\\})",
+      "captures": {
+        "1": {
+          "name": "punctuation.definition.placeholder.begin.morph"
+        },
+        "2": {
+          "name": "variable.placeholder.data.morph variable.other.data.morph"
+        },
+        "3": {
+          "name": "punctuation.separator.placeholder.morph"
+        },
+        "4": {
+          "name": "variable.placeholder.action.morph variable.other.action.morph"
+        },
+        "5": {
+          "name": "punctuation.separator.placeholder.morph"
+        },
+        "6": {
+          "name": "variable.placeholder.name.morph variable.other.name.morph"
+        },
+        "7": {
+          "name": "punctuation.definition.placeholder.end.morph"
         }
-      ]
-    },
-    "placeholder-content": {
-      "patterns": [
-        {
-          "name": "variable.placeholder.data.morph",
-          "match": "([^:]*)",
-          "captures": {
-            "1": {
-              "name": "variable.other.data.morph"
-            }
-          }
-        },
-        {
-          "name": "punctuation.separator.placeholder.morph",
-          "match": ":"
-        },
-        {
-          "name": "variable.placeholder.action.morph",
-          "match": "([^:]*)",
-          "captures": {
-            "1": {
-              "name": "variable.other.action.morph"
-            }
-          }
-        },
-        {
-          "name": "punctuation.separator.placeholder.morph",
-          "match": ":"
-        },
-        {
-          "name": "variable.placeholder.name.morph",
-          "match": "([^}]*)",
-          "captures": {
-            "1": {
-              "name": "variable.other.name.morph"
-            }
-          }
-        }
-      ]
+      }
     }
   }
 }

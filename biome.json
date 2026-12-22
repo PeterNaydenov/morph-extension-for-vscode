@@ -1,5 +1,5 @@
 {
-  "$schema": "https://biomejs.dev/schemas/2.5.10/schema.json",
+  "$schema": "https://biomejs.dev/schemas/2.6.11/schema.json",
   "files": {
     "includes": [
       "**",
@@ -14,7 +14,8 @@
       "!**/*.vsix",
       "!**/*.svg",
       "!**/*.png",
-      "!**/*.morph"
+      "!**/*.morph",
+      "!**/test-fixtures/grammars"
     ]
   },
   "formatter": {
@@ -62,6 +63,16 @@
       "source": {
         "organizeImports": "on"
       }
+    }
+  },
+  "markdown": {
+    "formatter": {
+      "enabled": false
+    }
+  },
+  "yaml": {
+    "formatter": {
+      "enabled": false
     }
   }
 }

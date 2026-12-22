@@ -4,7 +4,7 @@ Auto-generated from all feature plans. Last updated: 2025-11-18
 
 ## Active Technologies
 
-- TypeScript 5.x (VS Code extension standard) + VS Code Extension API, TextMate grammar, vscode-tmgrammar-tes (001-morph-syntax)
+- TypeScript 7.x + VS Code Extension API, TextMate grammar, grammar tests via vscode-textmate (scripts/test-grammar.js) (001-morph-syntax)
 - VS Code Theme API, JSON Theme Configuration, WCAG 2.1 Accessibility, Color Contrast Validation (002-theme-variants)
 
 ## Project Structure

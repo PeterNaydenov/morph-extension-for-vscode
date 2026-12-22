@@ -12,17 +12,10 @@ dist/
 build/
 *.tsbuildinfo
 
-# Compiled JavaScript files
-test/runTest.js
-test/runTest.js.map
-
 # Duplicate files (keep only src/ versions)
 /syntaxes/
 /themes/
 /language-configuration.json
-
-# Old test structure (now using test/ and test-fixtures/)
-/src/test/
 
 # VS Code
 .vscode/
